@@ -93,7 +93,7 @@ function ProductCard({ product }: ProductCardProps) {
           {product.stock > 0 ? (
             <ProductPrice value={Number(product.price)} />
           ) : (
-            <p className='text-destructive'>Out of stock</p>
+            <p className='text-destructive'>Out of stocks</p>
           )}
         </div>
       </CardContent>
